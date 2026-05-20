@@ -14,15 +14,8 @@ api_key_value = os.getenv("anthopic_api_key")  # Get the API key from environmen
 
 ask_Claude_Client = anthropic.Anthropic(api_key=api_key_value) 
 
-replyFromClaude = ask_Claude_Client.messages.create(model="claude-sonnet-4-6", max_tokens=100, 
-                       messages=[{"role": "user", "content": "Write a haiku about the ocean."}])
+replyFromClaude = ask_Claude_Client.messages.create(model="claude-sonnet-4-6", max_tokens=25, 
+                       messages=[{"role": "user", "content": "just give the longest word in the english language from literature?"}])
 
 print(replyFromClaude.content[0].text)
 
-
-
-
-
-
-
-client = anthropic.Anthropic(api_key="")
